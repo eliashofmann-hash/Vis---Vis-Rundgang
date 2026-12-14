@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#201a17">
+  <meta name="description" content="360°-Rundgang durch das Restaurant vis-à-vis. 73 Standorte im Erd- und Untergeschoss, mit direktem Standortwechsel per Bodenklick.">
+  <title>vis-à-vis · 360°-Rundgang</title>
+  <meta property="og:site_name" content="vis-à-vis">
+  <meta property="og:title" content="vis-à-vis · 360°-Rundgang">
+  <meta property="og:description" content="360°-Rundgang durch das Restaurant vis-à-vis. 73 Standorte im Erd- und Untergeschoss, mit direktem Standortwechsel per Bodenklick.">
+  <link rel="stylesheet" href="stil.css?v=60-gaestewc">
+</head>
+<body>
+<div class="seite">
+  <header class="kopf">
+    <div><span class="wortmarke">vis-à-vis</span><span class="untertitel">360°-Rundgang</span></div>
+    <div class="kopf-rechts">
+      <a class="planlink" id="architekturplan" target="_blank" rel="noopener" hidden></a>
+      <a href="plaene/Restaurant_vis-a-vis_Grundriss_Abgabe_mit_Terrassen.pdf#page=2" class="planlink" target="_blank" rel="noopener">Terrassenplan</a>
+      <div class="stand" id="stand"></div>
+    </div>
+  </header>
+
+  <main class="ansicht" id="ansicht" aria-label="360-Grad-Ansicht">
+    <img id="standbild" class="standbild" src="bilder/bar.jpg?v=60-gaestewc" alt="Panorama der Bar" draggable="false">
+    <canvas id="panorama" tabindex="0" aria-label="Panorama. Mit den Pfeiltasten umsehen und mit Plus oder Minus zoomen."></canvas>
+    <canvas id="ueberblendung" aria-hidden="true" hidden></canvas>
+    <span id="bodenziel" aria-hidden="true" hidden></span>
+    <div class="ort"><h1 id="ortname" aria-live="polite">Bar</h1><p id="status" role="status">Panorama wird geladen …</p></div>
+    <a class="objektlink" id="objektlink" target="_blank" rel="noopener" hidden>Spiegelplastik am Bankettzugang</a>
+    <div class="steuerung" aria-label="Panorama-Steuerung">
+      <button id="weniger" type="button" title="Herauszoomen" aria-label="Herauszoomen">−</button>
+      <button id="mehr" type="button" title="Hereinzoomen" aria-label="Hereinzoomen">+</button>
+      <button id="zentrieren" type="button" title="Blick zurücksetzen" aria-label="Blick zurücksetzen">⟳</button>
+      <button id="vollbild" type="button" title="Vollbild" aria-label="Vollbild">⛶</button>
+    </div>
+    <noscript><p class="hinweis">Aktiviere JavaScript, um dich im Panorama umzusehen.</p></noscript>
+  </main>
+
+  <footer class="fuss">
+    <div class="navigation">
+      <details class="nachbarliste" hidden><summary>Von hier erreichbar</summary>
+        <nav id="nachbarorte" aria-label="Benachbarte Standorte"></nav>
+      </details>
+      <div id="ebenen" class="ebenen" aria-label="Geschoss wählen" hidden></div>
+      <nav id="orte" aria-label="Standorte im Rundgang"></nav>
+    </div>
+    <p id="format" class="format"></p>
+  </footer>
+</div>
+<script src="rundgang.js?v=60-gaestewc"></script>
+<script src="bodenkarte.js?v=60-gaestewc"></script>
+<script src="viewer.js?v=60-gaestewc"></script>
+</body>
+</html>

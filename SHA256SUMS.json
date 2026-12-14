@@ -1,0 +1,435 @@
+{
+  "version": 60,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 43,
+      "sha256": "75af3e5db59c5acdfde66630ce7c96d9b28a5e0c81c1cef5c3e09905538e3527"
+    },
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "bilder/bankett.jpg",
+      "bytes": 3421023,
+      "sha256": "7490089beb9d86319426794d18371eab46b6de43aa4df58964467165289f7ff6"
+    },
+    {
+      "path": "bilder/bankett_spiegel.jpg",
+      "bytes": 3418271,
+      "sha256": "ac489a165c942fd896dca23701c768db2070f9404b867e758514e71124f2ce99"
+    },
+    {
+      "path": "bilder/bar.jpg",
+      "bytes": 3438265,
+      "sha256": "984a0b9b7de860415484cc4e2b2583d2feac4c2dd7cb142bc7e18a0c939f925d"
+    },
+    {
+      "path": "bilder/buero.jpg",
+      "bytes": 1840169,
+      "sha256": "383e40967a86885ebb943965f2a0482a5f33d81782627526bc20bcf61bd7d787"
+    },
+    {
+      "path": "bilder/eg_bankett_nord.jpg",
+      "bytes": 3355482,
+      "sha256": "d976d74cf8a13766233ac6acdba061d247c853572b0270d0e9b602c286bfba88"
+    },
+    {
+      "path": "bilder/eg_bankett_sued.jpg",
+      "bytes": 3135130,
+      "sha256": "a057f0c8c428b630f6b58debd40c90ab42fe619f76b0eb281dce6e65da613234"
+    },
+    {
+      "path": "bilder/eg_bankett_west.jpg",
+      "bytes": 3568725,
+      "sha256": "79c057da00a9a3f52a5ed1b849b56ba239b2530596810f4370b4d3fa62c92751"
+    },
+    {
+      "path": "bilder/eg_gaestetreppe.jpg",
+      "bytes": 2365559,
+      "sha256": "7dd0857492114dab0309a2e5e201d698ed3f7b5bf266d6191b38b54a25dd51cc"
+    },
+    {
+      "path": "bilder/eg_kueche_mitte.jpg",
+      "bytes": 1966123,
+      "sha256": "6119d167d16e27fd51232f1f3f74031c27d96ac17c8d865b13f5a38dc28c66d6"
+    },
+    {
+      "path": "bilder/eg_kueche_nord.jpg",
+      "bytes": 1656360,
+      "sha256": "97fb7b7c5833440aee6a9037ad932d50f68dc7fae490b26da8ae9bc0bf06abcf"
+    },
+    {
+      "path": "bilder/eg_kueche_sued.jpg",
+      "bytes": 1807548,
+      "sha256": "015972c14ec4d45aa586f4a78faf252a17e5d78c3e299aa526322547cf6b478e"
+    },
+    {
+      "path": "bilder/eg_nordfenster.jpg",
+      "bytes": 3340044,
+      "sha256": "d151d46c52cc85a7fb4a928332e5edd53bd122d70131d61c118f1203263e6716"
+    },
+    {
+      "path": "bilder/eg_personaltreppe.jpg",
+      "bytes": 1491784,
+      "sha256": "cdde5738c54d1b89026777a3b8fa848cb84934d0b6b81e3e0572ecc54a2e023e"
+    },
+    {
+      "path": "bilder/eg_schritt_01.jpg",
+      "bytes": 3582803,
+      "sha256": "eb21dcaf8101f1c8b5e87b9dfe7e0859b135a0a4c9deeade18e14cf82a5a1634"
+    },
+    {
+      "path": "bilder/eg_schritt_02.jpg",
+      "bytes": 3597479,
+      "sha256": "5a8532e18ef42786a52c9ba4ab1d3fd8e4b72491b48fd116821000e90faeb2e4"
+    },
+    {
+      "path": "bilder/eg_schritt_03.jpg",
+      "bytes": 3585335,
+      "sha256": "754c20b0622d0fca89311e5bc2fe3bc19e0251b86a6a888a38b6d786a8774437"
+    },
+    {
+      "path": "bilder/eg_schritt_04.jpg",
+      "bytes": 3327650,
+      "sha256": "12dfbf510ac6868e331a674121c91f368ac7c2da407da2b86818b0dfb604c197"
+    },
+    {
+      "path": "bilder/eg_schritt_05.jpg",
+      "bytes": 3650332,
+      "sha256": "841679d5065b4bd11ee2560e4038ee3d4cc8ae256566da53a5f348e976b211f1"
+    },
+    {
+      "path": "bilder/eg_schritt_06.jpg",
+      "bytes": 3567712,
+      "sha256": "e86646126874336fa9ca3e3e704c9aecbe674e702b9a334f808f66356c9e2738"
+    },
+    {
+      "path": "bilder/eg_schritt_07.jpg",
+      "bytes": 3357059,
+      "sha256": "db1be18cae39249b25c0ae8d454b8857e8adeeede01712fca51f86955b8d44ad"
+    },
+    {
+      "path": "bilder/eg_schritt_08.jpg",
+      "bytes": 3254319,
+      "sha256": "545c9cb4326f3c0f79797d693baad26ae0223fd2cafb37c2a5b38ebb2f39d189"
+    },
+    {
+      "path": "bilder/eg_schritt_09.jpg",
+      "bytes": 3398840,
+      "sha256": "35e863a663b143c14a370c041ce7f618a0bfa8df2c6c5336055e08eb3cdd030b"
+    },
+    {
+      "path": "bilder/eg_schritt_10.jpg",
+      "bytes": 3166588,
+      "sha256": "d965f265510c7c2b5457894f48ad96f1fdaed35de9e6cfa23608bd499349e4c1"
+    },
+    {
+      "path": "bilder/eg_schritt_11.jpg",
+      "bytes": 2999321,
+      "sha256": "78c44b34ddee4ceef5003e3ca1d1d55d809dea8ee14951157fcd49ffd8787000"
+    },
+    {
+      "path": "bilder/eg_schritt_12.jpg",
+      "bytes": 3148994,
+      "sha256": "6a9315189e4c9cfe9df4c1f9c55bc7db5d8d89dd547e3b371a8f6ace6eee024f"
+    },
+    {
+      "path": "bilder/eg_schritt_13.jpg",
+      "bytes": 3557843,
+      "sha256": "cbccd44c87a923ff40b32fb81fa426d3a6c8796430f18436979f3cd763a813be"
+    },
+    {
+      "path": "bilder/eg_schritt_14.jpg",
+      "bytes": 3368849,
+      "sha256": "9b0e361d90cbb74c24c8662ff825247cce9ed3d0d017af5f047ccf105f6f9b48"
+    },
+    {
+      "path": "bilder/eg_schritt_15.jpg",
+      "bytes": 3516380,
+      "sha256": "c017fc864c2267ddb4dd73e06961ae191586cf781bc2e1e61ed8ca0d10116067"
+    },
+    {
+      "path": "bilder/eg_schritt_16.jpg",
+      "bytes": 3541492,
+      "sha256": "cbfbf716060eb36d71532299c8fed8f7a00171819e4b3b8a8a76486bd05193ee"
+    },
+    {
+      "path": "bilder/eg_schritt_17.jpg",
+      "bytes": 3614799,
+      "sha256": "53286c8deee09eae316956026b29038cc2d3e8ce461412eddaa2fff55cb2848d"
+    },
+    {
+      "path": "bilder/eg_schritt_18.jpg",
+      "bytes": 3557746,
+      "sha256": "a6d47170c7f38b95f7aae6daed1375f663edbdb9741061a3642a107b30c300a5"
+    },
+    {
+      "path": "bilder/eg_schritt_19.jpg",
+      "bytes": 3618364,
+      "sha256": "74556fd257d448f72c1ffbe63e1eb611b5c8741fae051c0c2b738e72cd54d565"
+    },
+    {
+      "path": "bilder/eg_schritt_20.jpg",
+      "bytes": 3548004,
+      "sha256": "bfdc164ac1dea9ee58733a702f386816d159df8a67904afbd44763453b2511f0"
+    },
+    {
+      "path": "bilder/eg_schritt_21.jpg",
+      "bytes": 3581309,
+      "sha256": "bdf39f571cc7d9683c719dabfdb27815f27be4a4f0deb60aae620f8224dfcbb1"
+    },
+    {
+      "path": "bilder/eg_schritt_22.jpg",
+      "bytes": 1719079,
+      "sha256": "e79689da75c7e1c33bbe2c593364d5398751e6613aa9b18c579da0a690eadd71"
+    },
+    {
+      "path": "bilder/eg_schritt_23.jpg",
+      "bytes": 1757520,
+      "sha256": "1f3bede12577637bd02da01d1ddb486cd39d072054642f9745a6b854a49c12e9"
+    },
+    {
+      "path": "bilder/eg_schritt_24.jpg",
+      "bytes": 2300409,
+      "sha256": "1cc4f8616cf2c042d94a9f7f9aefefbcf92e8891f0a5f420b03878c0d3db5dcd"
+    },
+    {
+      "path": "bilder/eg_schritt_25.jpg",
+      "bytes": 3208905,
+      "sha256": "a6aad09a07319bc2a92aaf449c2a4058e8a56264ab25ff474274c6a866500543"
+    },
+    {
+      "path": "bilder/eg_schritt_27.jpg",
+      "bytes": 1436325,
+      "sha256": "96a5f7fd11a03157ebf959f22a0fd17a4d98880d92287d59474e2422e047069a"
+    },
+    {
+      "path": "bilder/eg_schritt_28.jpg",
+      "bytes": 1762948,
+      "sha256": "80b61015dbaf009d870ec35b68d60e7cc65be8c903e36135485b3e39f956d794"
+    },
+    {
+      "path": "bilder/eg_schritt_29.jpg",
+      "bytes": 1903947,
+      "sha256": "4775908a2ae45d984398012160d7d9bbf9fcc9994fc6626fbf789d123aa2bf6f"
+    },
+    {
+      "path": "bilder/eg_schritt_30.jpg",
+      "bytes": 2095682,
+      "sha256": "70c6cfdd126ee2d8c2066cb95881c89dd3a7800b0011ce77065e7ae0fb4d8848"
+    },
+    {
+      "path": "bilder/eg_schritt_31.jpg",
+      "bytes": 1797146,
+      "sha256": "156936c5b81a715fc62fa413b10969ae01d35c795aea464120ccd47c0249f075"
+    },
+    {
+      "path": "bilder/gang.jpg",
+      "bytes": 3213379,
+      "sha256": "5fe6f5cfb36443ca07cd65be05c57a8e1e81607c0f5b74411c338b007250dfaf"
+    },
+    {
+      "path": "bilder/kueche.jpg",
+      "bytes": 2014027,
+      "sha256": "a913071716223f37d3099019b7cc209adce16818884b6b5c618ff4748ad0d469"
+    },
+    {
+      "path": "bilder/lager.jpg",
+      "bytes": 1970867,
+      "sha256": "dc165a7d56838df0b1d99e2229471613672f0dd893b0651a015d9fcc1d23a7d2"
+    },
+    {
+      "path": "bilder/office.jpg",
+      "bytes": 1739672,
+      "sha256": "e2ddde0ba5386bc3450f90e6dafbe41a98f584859d51642409c86995c1012124"
+    },
+    {
+      "path": "bilder/pass.jpg",
+      "bytes": 3200161,
+      "sha256": "ea19ec291926a742365bb4eba0015752f5286eea27c184508a87a2c0cc65d959"
+    },
+    {
+      "path": "bilder/restaurant.jpg",
+      "bytes": 3733438,
+      "sha256": "5829fb874b8c9bf70917fc498aedbcb569daf41ec24a2489bd7349165f7f681b"
+    },
+    {
+      "path": "bilder/sitznische.jpg",
+      "bytes": 3563641,
+      "sha256": "ea26564843de0d26ef5d4e372a43314cdc180985d7b7bc60c1d7c660aaf4d54e"
+    },
+    {
+      "path": "bilder/spiegelplastik-detail.jpg",
+      "bytes": 285395,
+      "sha256": "5872b84382a78d485aeaaaf5f72df84954a72b2d4fb3f4962f4ee1df30c54ab0"
+    },
+    {
+      "path": "bilder/ug_bio.jpg",
+      "bytes": 1647185,
+      "sha256": "6d2c2bb2ee0765a7846f124c97ed621a304162844dac55bac2c652c34ac14f20"
+    },
+    {
+      "path": "bilder/ug_economat.jpg",
+      "bytes": 1724788,
+      "sha256": "eb9120aa32f53e537e053b0cc2f185029d60e5415a1893d0d58799aca6ed494b"
+    },
+    {
+      "path": "bilder/ug_fleisch.jpg",
+      "bytes": 1145392,
+      "sha256": "4f2ae7012ca8216a70be88db08fe8909ec7ac09b23f76acf6ec3a796936f3f02"
+    },
+    {
+      "path": "bilder/ug_gaestetreppe.jpg",
+      "bytes": 2014454,
+      "sha256": "14a361cc6a7dfa35665aecbcd5dc7d2ae81321f1f643bb65a63b4f67223c58de"
+    },
+    {
+      "path": "bilder/ug_garderobe_damen.jpg",
+      "bytes": 1386610,
+      "sha256": "a730962898e89fb9acd1bf5d139c6b15f94d6e8874153119a334ba75adfd6fbd"
+    },
+    {
+      "path": "bilder/ug_garderobe_herren.jpg",
+      "bytes": 1521249,
+      "sha256": "ff91e31b1e5148ba6b6410663fb357de2f7ae31a1bcf234b0c58295b75780598"
+    },
+    {
+      "path": "bilder/ug_gemuese.jpg",
+      "bytes": 1642707,
+      "sha256": "06749335e09d94381ee39f1f3910e04460c033b5cf211216f2e49496bc5eb5ae"
+    },
+    {
+      "path": "bilder/ug_getraenke.jpg",
+      "bytes": 1547580,
+      "sha256": "7f9cae60d5634b35cb72c98ab50eaae7473cef71432cbacd98ead87338fd467d"
+    },
+    {
+      "path": "bilder/ug_korridor.jpg",
+      "bytes": 1642860,
+      "sha256": "ca19b902d68540fa002408c2ecfa901b7eb4684f49953b9755d61695596c6b0f"
+    },
+    {
+      "path": "bilder/ug_kuehlgang.jpg",
+      "bytes": 1509634,
+      "sha256": "b4ff5cb7c5468d50f867a47d3b4bfdca12b893618ed9fab8f73c4aa91f3efef4"
+    },
+    {
+      "path": "bilder/ug_personaltreppe.jpg",
+      "bytes": 1644440,
+      "sha256": "69099bac539b4d819f6c8c6c918c702ba6b81448a9fd8f67507e616d64e67d82"
+    },
+    {
+      "path": "bilder/ug_schritt_01.jpg",
+      "bytes": 1591928,
+      "sha256": "cbee25ee1ebb3ffe1c05b7097831acc9e9dfc117f2a879206d234b728bb6a6ae"
+    },
+    {
+      "path": "bilder/ug_schritt_02.jpg",
+      "bytes": 1369610,
+      "sha256": "b9f44302cd2770620736f127e096394147616f65f6217a06354baa7fbf48b489"
+    },
+    {
+      "path": "bilder/ug_schritt_03.jpg",
+      "bytes": 1479547,
+      "sha256": "a7be7ca3c6abe02474bb35e329cb993a5d479c0bf81834d99dffa4386b6e0ece"
+    },
+    {
+      "path": "bilder/ug_schritt_04.jpg",
+      "bytes": 1630429,
+      "sha256": "cb0e011f8136197e866dd1fde300bdfca38171b18339af9eede1e85609a19bf3"
+    },
+    {
+      "path": "bilder/ug_schritt_05.jpg",
+      "bytes": 1480157,
+      "sha256": "d87644f88acfdfdeb425d5cc3f20297187f67fab5fe6e46c9a597f6272685767"
+    },
+    {
+      "path": "bilder/ug_schritt_06.jpg",
+      "bytes": 1588404,
+      "sha256": "f0bb011b9c659bd32dc161d83ee52e13ab6d99b5d02a929d3aa2f13d85e0ffa0"
+    },
+    {
+      "path": "bilder/ug_tk.jpg",
+      "bytes": 1693425,
+      "sha256": "21ed7e5a52d289fc70b470b33e6af41f1c25b1366d34275dc39476cb396c3a2c"
+    },
+    {
+      "path": "bilder/ug_vorraum.jpg",
+      "bytes": 1480089,
+      "sha256": "20fd89ec93748dc8b91219666a7f5be2617ff19bc627f4e211d140beef80ef65"
+    },
+    {
+      "path": "bilder/ug_wc_damen.jpg",
+      "bytes": 2478147,
+      "sha256": "98aacc985743d42c31126d133d7f4a36b2cecfbb3873ca2d8ac4ab51ec8f9954"
+    },
+    {
+      "path": "bilder/ug_wc_herren.jpg",
+      "bytes": 2116527,
+      "sha256": "4effa28d4dea3b7ff4c13815fd8ab7d2aa3b1af37f8a10a4f32d25b5eafccbe2"
+    },
+    {
+      "path": "bilder/waren.jpg",
+      "bytes": 1678952,
+      "sha256": "7e582b851d9a103fea2f1e639be297e59dfe6d5854310aeaa824b88e75014d70"
+    },
+    {
+      "path": "bilder/wein.jpg",
+      "bytes": 2760589,
+      "sha256": "4968aa1cb07f87370bd2a8970b6245deb153e233f9039e6ec05658104bc98b2d"
+    },
+    {
+      "path": "bodenkarte.js",
+      "bytes": 185994,
+      "sha256": "7f817d6ee92f13a40d264427a00f1360412808b49aef3df62e89d4d11438ea59"
+    },
+    {
+      "path": "index.html",
+      "bytes": 3254,
+      "sha256": "7e8c8e5d6af0e2543d7b738e71b4b99dc4334f16c6fc0bb55fa2f8aaa71ea1e5"
+    },
+    {
+      "path": "plaene/Restaurant_vis-a-vis_Grundriss_Abgabe_mit_Terrassen.pdf",
+      "bytes": 2154108,
+      "sha256": "f90a72bebdd8e1d37c34b0f09170403f1f8b0b362fc1660b09ab23e2bca0b17a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2910,
+      "sha256": "46d5f71321da8a8001810439b0dc4f0f62a6be10db69299af916788858296453"
+    },
+    {
+      "path": "rundgang.js",
+      "bytes": 81651,
+      "sha256": "093528c5ca5fbbb1fca760c9d0b44d725c11ecc835d31a640311c49ea0a77693"
+    },
+    {
+      "path": "Start_Mac.command",
+      "bytes": 400,
+      "sha256": "bcac737cb53ef29c5849ca384701078b9a55e2eb87cde8135bdba264e87c732e"
+    },
+    {
+      "path": "start_server.py",
+      "bytes": 1980,
+      "sha256": "fc9020163854b39fcdcea8d524b1e656c69ad278629eded2bbc904b6a573a9a4"
+    },
+    {
+      "path": "start_server.rb",
+      "bytes": 2687,
+      "sha256": "a54c585ee3b3b16d011468beb12d66ece1681a639416a7c7a41552d93ec7f8dd"
+    },
+    {
+      "path": "stil.css",
+      "bytes": 5386,
+      "sha256": "8db0de29666ab95378480bbae224a5972fc91f63e322890e16fcdefd3a1ac1da"
+    },
+    {
+      "path": "viewer.js",
+      "bytes": 20676,
+      "sha256": "fff89c4442462fc96cb7c1625f87d60a5aa775c8623385209dc32d4be2a3af28"
+    }
+  ]
+}
